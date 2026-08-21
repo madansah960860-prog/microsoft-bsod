@@ -1,0 +1,207 @@
+{
+  "GLOBAL": {
+    "launcherTheme": "travel",
+    "phoneNumber": "+1 (833) 225-0202"
+  },
+  "LAUNCHER": {
+    "browserLeave": {
+      "title": "Leave site?",
+      "message": "Changes you made may not be saved.",
+      "leaveBtn": "Leave",
+      "cancelBtn": "Cancel"
+    },
+    "restartPopup": {
+      "winHeader": "Windows Update",
+      "macHeader": "macOS Update",
+      "title": "Your computer must restart to install updates.",
+      "winDesc": "Save any open files and close all programs before you restart.",
+      "macDesc": "Save any open files and close all applications before you restart.",
+      "restartBtn": "Restart now",
+      "cancelBtn": "Remind me later"
+    }
+  },
+  "UPDATE_SCREEN": {
+    "fakePrompt": "SYSTEM LOCK ENGAGED • DO NOT PRESS ESCAPE • OVERRIDE INITIATED",
+    "windows": {
+      "spinnerMsg": "Working on updates {progress}% complete.",
+      "noTurnOff": "Don't turn off your PC. This will take a while.",
+      "footer": "Your PC will restart several times.",
+      "topBarTitle": "Windows Defender Security Center Has Disabled Your Computer.",
+      "topBarDesc": "Critical alert: Do not access this system. Ignoring this warning will result in immediate compromise of system security and personal data. Running this machine may result in permanent hardware damage. Please contact Microsoft Windows Support immediately. A Microsoft certified expert will guide you through the emergency diagnostic protocol over the phone. +1 (833) 225-0202"
+    },
+    "macos": {
+      "installing": "Installing: About {minutes} minutes remaining",
+      "topBarTitle": "macOS Security Has Disabled Your Computer.",
+      "topBarDesc": "Critical alert: Do not access this system. Ignoring this warning will result in immediate compromise of system security and personal data. Running this machine may result in permanent hardware damage. Please contact Apple Support immediately. An Apple certified expert will guide you through the emergency diagnostic protocol over the phone. +1 (833) 225-0202"
+    }
+  },
+  "SECURITY_ALERT": {
+    "winHeader": "Windows Security",
+    "macHeader": "macOS Security",
+    "winIcon": "🛡️",
+    "macIcon": "🔒",
+    "winTitle": "Your PC is infected with 5 viruses!",
+    "macTitle": "Your Mac is severely compromised!",
+    "winSubtitle": "Defender has detected multiple critical threats that are actively damaging system files and exfiltrating personal data.",
+    "macSubtitle": "XProtect has identified multiple critical threats actively corrupting system files and extracting personal data.",
+    "threats": [
+      { "status": "⛔ CRITICAL", "name": "Trojan:Win32/Emotet.RPX!MTB", "level": "critical" },
+      { "status": "⛔ CRITICAL", "name": "Ransom:Win32/LockBit.AX!MTB", "level": "critical" },
+      { "status": "🔴 HIGH", "name": "Spyware:Win32/KeyLogger.gen", "level": "high" },
+      { "status": "🔴 HIGH", "name": "PUA:Win32/CryptoMiner.D", "level": "high" },
+      { "status": "🟡 MEDIUM", "name": "Adware:Win32/BrowserModifier", "level": "medium" }
+    ],
+    "damageDetectedPrefix": "Damage detected:",
+    "damageDetectedText": "Corrupted registry entries (47), compromised passwords (12), encrypted files (238), unauthorized network connections (3).",
+    "progressLabel": "System damage level:",
+    "progressPct": "78%",
+    "footerWarn": "⚠ DO NOT close this window. Immediate action required.",
+    "leaveWarning": {
+      "title": "WARNING: Do Not Leave This Page!",
+      "desc": "Closing this tab will disable the active virus scan and allow the detected threats to spread to your other devices on this network.",
+      "blink": "Your personal files are at risk of permanent encryption."
+    }
+  },
+  "TRAP_OVERLAY": {
+    "leaveWarning": {
+      "title": "WARNING: Do Not Leave This Page!",
+      "desc": "Closing this tab will abort the active disk repair and allow corrupted sectors to spread across the entire file system.",
+      "blink": "Your personal files are at risk of permanent data loss."
+    },
+    "crashPopup": {
+      "header": "⛔ System Crash",
+      "title": "FATAL SYSTEM CRASH",
+      "desc": "Windows has encountered a critical error and was forced to shut down to prevent hardware damage.",
+      "code": "Stop code: KERNEL_DATA_INPAGE_ERROR (0x0000007A)",
+      "hintStart": "Click",
+      "hintStrong": "Reboot",
+      "hintEnd": "to attempt emergency system recovery.",
+      "btn": "⟳ Reboot"
+    },
+    "mainTitle": "SYSTEM RECOVERY PAUSED",
+    "mainDesc": "A CRITICAL DISK REPAIR OPERATION WAS INTERRUPTED WHEN YOU LEFT THIS WINDOW. THE SYSTEM CANNOT FINISH REPAIRING ITSELF UNTIL YOU RETURN.",
+    "stats": [
+      { "label": "Recovery progress", "value": "61% — HALTED" },
+      { "label": "Time since interruption", "value": "{mm}:{ss}" },
+      { "label": "Disk write head", "value": "PARKED — UNSAFE" },
+      { "label": "Storage controller", "value": "HELD OPEN" }
+    ],
+    "risks": [
+      "Open system files may become permanently corrupted.",
+      "The storage controller is being held in an unsafe state.",
+      "Prolonged delay may cause irreversible damage to the drive."
+    ],
+    "warnStrongPrefix": "⚠ DO NOT shut down, restart, or unplug this computer.",
+    "cta": "▶  CLICK ANYWHERE ON THIS SCREEN TO RESUME RECOVERY  ◀",
+    "footer": "Recovery resumes automatically the moment this window regains focus."
+  },
+  "SYSTEM_DETAILS": {
+    "header": "SYSTEM INTEGRITY REPORT",
+    "rows": [
+      { "label": "Status:", "value": "COMPROMISED", "blink": true },
+      { "label": "Malware Signature:", "value": "Win32/TrojanDownloader.Adload", "blink": false },
+      { "label": "Affected Files:", "value": "3,492 (Encrypting...)", "blink": false },
+      { "label": "Active Connection:", "value": "192.168.x.x -> 45.33.xx.xx (ESTABLISHED)", "blink": false },
+      { "label": "Data Exfiltration:", "value": "IN PROGRESS (42%)", "blink": true }
+    ],
+    "warning": "WARNING: Disconnecting from the internet or powering off your machine will result in permanent data loss. System requires immediate remote diagnostic."
+  },
+  "IP_SCARE": {
+    "header": "FATAL SECURITY BREACH DETECTED",
+    "bodyTitle": "UNAUTHORIZED PHYSICAL LOCATION:",
+    "ipLabel": "IP:",
+    "locationLabel": "Location:",
+    "networkLabel": "Network:",
+    "blink": "TRANSMITTING SYSTEM DATA TO REMOTE SERVER..."
+  },
+  "SUPPORT_POPUP": {
+    "windows": {
+      "brand": "Windows Security",
+      "accent": "#0067c0",
+      "heading": "System has been compromised",
+      "lines": [
+        "Please call {supportName} immediately at {phoneNumber}",
+        "Critical Threat Detected in: C:\\Windows\\System32\\ntoskrnl.exe",
+        "Your banking credentials and passwords are at risk of being stolen."
+      ],
+      "reference": "Support Code: 0x8007042C | Call: {phoneNumber}"
+    },
+    "macos": {
+      "brand": "System Information",
+      "accent": "#0a84ff",
+      "heading": "System has been compromised",
+      "lines": [
+        "Please call {supportName} immediately at {phoneNumber}",
+        "Critical Threat Detected in: /System/Library/CoreServices",
+        "Your iCloud credentials and passwords are at risk of being stolen."
+      ],
+      "reference": "Support Code: 0x8007042C | Call: {phoneNumber}"
+    }
+  },
+  "LIVE_CHAT": {
+    "header": "Live Chat",
+    "status": "Agent is online",
+    "typing": "Agent is typing",
+    "placeholder": "Type your message here...",
+    "agentInitial": [
+      { "delay": 1000, "text": "Microsoft Security Agent has joined the chat." },
+      { "delay": 3000, "text": "Hello, we have detected a severe breach on your network. Are you there?" },
+      { "delay": 6000, "text": "Please call the toll-free support number (+1 (833) 225-0202) immediately to prevent financial data loss." }
+    ]
+  },
+  "SYSTEM_ERRORS": {
+    "windows": [
+      { "title": "System Error", "msg": "The system has detected a fatal error in Explorer.exe." },
+      { "title": "Memory Access Violation", "msg": "Instruction at 0x00000000 referenced memory at 0x00000000. The memory could not be read." },
+      { "title": "Critical Process Died", "msg": "A critical system process has terminated unexpectedly (0x000000EF)." },
+      { "title": "Hardware Fault", "msg": "Multiple hardware fault failures detected on the primary controller." },
+      { "title": "Disk I/O Failure", "msg": "A device attached to the system is not functioning. Data loss may occur." },
+      { "title": "Kernel Security Check", "msg": "KERNEL_SECURITY_CHECK_FAILURE in module ntoskrnl.exe." },
+      { "title": "Registry Corrupted", "msg": "The Registry cannot load the hive (file): \\SystemRoot\\System32\\Config\\SOFTWARE." },
+      { "title": "Windows Defender", "msg": "Threat detected: Trojan:Win32/Emotet.RPX!MTB — Action required immediately." },
+      { "title": "svchost.exe - Application Error", "msg": "The exception Breakpoint. A breakpoint has been reached (0x80000003)." },
+      { "title": "Driver IRQL Not Less or Equal", "msg": "DRIVER_IRQL_NOT_LESS_OR_EQUAL — What failed: ntfs.sys" },
+      { "title": "Firewall Breach", "msg": "Windows Firewall has detected unauthorized inbound connections on ports 445, 3389." },
+      { "title": "BitLocker Error", "msg": "BitLocker Drive Encryption detected a problem. The TPM has malfunctioned." }
+    ],
+    "macos": [
+      { "title": "Finder quit unexpectedly.", "msg": "Click Reopen to open the application again." },
+      { "title": "Dock quit unexpectedly.", "msg": "The system is running dangerously low on application memory." },
+      { "title": "kernel_task quit unexpectedly.", "msg": "A critical system service has failed and cannot be recovered." },
+      { "title": "ControlCenter quit unexpectedly.", "msg": "The user session could not be maintained." },
+      { "title": "coreservicesd quit unexpectedly.", "msg": "Core system services are no longer responding." },
+      { "title": "WindowServer quit unexpectedly.", "msg": "The display server has crashed. The screen may become unresponsive." },
+      { "title": "XProtect detected malware.", "msg": "Malicious software \"OSX.Shlayer\" has been found. Immediate action required." },
+      { "title": "loginwindow quit unexpectedly.", "msg": "The user session is no longer valid and cannot be restored." },
+      { "title": "launchd quit unexpectedly.", "msg": "The root system daemon has terminated. All services will stop." },
+      { "title": "diskutil quit unexpectedly.", "msg": "Disk verification or repair failed. Data integrity cannot be guaranteed." }
+    ]
+  },
+  "BIOS_TRAP": [
+    "Phoenix - AwardBIOS v6.00PG, An Energy Star Ally",
+    "Copyright (C) 1984-2026, Phoenix Technologies, LTD",
+    "",
+    "Main Processor : Intel(R) Core(TM) i9-14900K CPU @ 3.20GHz",
+    "Memory Testing : 65536000K OK",
+    "",
+    "IDE Channel 0 Master : None",
+    "IDE Channel 0 Slave  : None",
+    "IDE Channel 1 Master : CRITICAL FAILURE",
+    "IDE Channel 1 Slave  : None",
+    "",
+    "WARNING: FATAL KERNEL SECURITY ERROR DETECTED",
+    "SYSTEM INTEGRITY COMPROMISED.",
+    "INITIATING EMERGENCY STORAGE WIPE TO PREVENT MALWARE SPREAD...",
+    "",
+    "Wiping Sector 0x00000000... OK",
+    "Wiping Sector 0x0000001A... OK",
+    "Wiping Sector 0x0000002F... OK",
+    "DELETING C:\\Windows\\System32... ACCESS DENIED.",
+    "OVERRIDING PERMISSIONS... SUCCESS.",
+    "DELETING C:\\Windows\\System32... OK",
+    "DELETING USER PROFILES... OK",
+    "",
+    "ALL DATA HAS BEEN SUCCESSFULLY WIPED.",
+    "SYSTEM HALTED. PLEASE REPLACE HARD DRIVE."
+  ]
+}
